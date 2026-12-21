@@ -1,5 +1,4 @@
 # Config file for discover service
-# Config for discovery service
 server:
   port: 8761
 
@@ -13,3 +12,5 @@ management:
     web:
       exposure:
         include: health,info
+app:
+  runtime-message: "Hello from GitHub - Version 1"
