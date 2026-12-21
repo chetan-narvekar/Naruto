@@ -13,4 +13,4 @@ management:
       exposure:
         include: health,info
 app:
-  runtime-message: "Hello from GitHub - Version 1"
+  runtime-message: "Hello from GitHub - Version 2"
