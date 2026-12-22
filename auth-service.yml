@@ -12,3 +12,9 @@ security:
     issuer: shinobiverse-auth
     expiration: 900
     refresh-expiration: 604800
+
+eureka:
+  instance:
+    hostname: host.docker.internal
+    prefer-ip-address: false
+    non-secure-port: 8083
