@@ -13,25 +13,25 @@ spring:
               predicates:
                 - Path=/api/auth/**
 
-            - id: shinobi-service
-              uri: lb://SHINOBI-SERVICE
-              predicates:
-                - Path=/api/shinobis/**
+            # - id: shinobi-service
+            #   uri: lb://SHINOBI-SERVICE
+            #   predicates:
+            #     - Path=/api/shinobis/**
 
-            - id: mission-service
-              uri: lb://MISSION-SERVICE
-              predicates:
-                - Path=/api/missions/**
+            # - id: mission-service
+            #   uri: lb://MISSION-SERVICE
+            #   predicates:
+            #     - Path=/api/missions/**
 
-            - id: team-service
-              uri: lb://TEAM-SERVICE
-              predicates:
-                - Path=/api/teams/**
+            # - id: team-service
+            #   uri: lb://TEAM-SERVICE
+            #   predicates:
+            #     - Path=/api/teams/**
 
-            - id: reward-service
-              uri: lb://REWARD-SERVICE
-              predicates:
-                - Path=/api/rewards/**
+            # - id: reward-service
+            #   uri: lb://REWARD-SERVICE
+            #   predicates:
+            #     - Path=/api/rewards/**
 
 security:
   jwt:
