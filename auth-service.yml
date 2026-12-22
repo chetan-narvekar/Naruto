@@ -5,3 +5,10 @@ server:
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5433/shinobi_db?currentSchema=auth_service
+
+security:
+  jwt:
+    secret: ${JWT_SECRET_BASE64:Py+iM0RLDoelxAJ3SZxL5L1z7jujb2WFzT6WfLp08AY}
+    issuer: shinobiverse-auth
+    expiration: 900
+    refresh-expiration: 604800
