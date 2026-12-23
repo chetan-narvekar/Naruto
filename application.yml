@@ -5,7 +5,11 @@ spring:
       kafka:
         binder:
           brokers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:29092}
-
+    gateway:
+      server:
+        webflux:
+          observability:
+            enabled: true
   datasource:
     username: ${DB_USERNAME:shinobi_user}
     password: ${DB_PASSWORD:shinobi_password}
@@ -41,7 +45,7 @@ management:
     export:
       zipkin:
         endpoint: ${ZIPKIN_ENDPOINT:http://localhost:9411/api/v2/spans}
-        
+
 eureka:
   client:
     service-url:
