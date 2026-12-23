@@ -19,10 +19,10 @@ spring:
                     redis-rate-limiter.replenishRate: 1
                     redis-rate-limiter.burstCapacity: 60
                     redis-rate-limiter.requestedTokens: 12
-            # - id: shinobi-service
-            #   uri: lb://SHINOBI-SERVICE
-            #   predicates:
-            #     - Path=/api/shinobis/**
+            - id: shinobi-service
+              uri: lb://SHINOBI-SERVICE
+              predicates:
+                - Path=/api/shinobis/**
 
             # - id: mission-service
             #   uri: lb://MISSION-SERVICE
