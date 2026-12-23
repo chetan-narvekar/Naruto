@@ -43,8 +43,3 @@ security:
   jwt:
     secret: ${JWT_SECRET_BASE64:Py+iM0RLDoelxAJ3SZxL5L1z7jujb2WFzT6WfLp08AY}
     issuer: shinobiverse-auth
-
-management:
-  tracing:
-    sampling:
-      probability: 0
